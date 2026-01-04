@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: config-server
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/shivam-codespace/configuration_properties.git
+          clone-on-start: true
+
+management:
+  security:
+    enabled: false
+      

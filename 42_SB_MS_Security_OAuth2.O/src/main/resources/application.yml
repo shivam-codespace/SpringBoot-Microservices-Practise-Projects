@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: 42_SB_MS_Security_OAuth2
+
+  security:
+    oauth2:
+      client:
+        registration:
+          github:
+            client-id: Ov23li93PNc0GI0FHU15
+            client-secret: a57f13b65fa03bdf3210d5668713ccee930fcc21
+            scope:
+              - user
+              - email

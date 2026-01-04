@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: CLOUD-API-GATEWAY
+
+  cloud:
+    gateway:
+      server:
+        webflux:
+          discovery:
+            locator:
+              enabled: true
+              lower-case-service-id: true
+          routes:
+            - id: welcome-api
+              uri: lb://welcome-api
+              predicates:
+                - Path=/welcome
+            - id: greet-api
+              uri: lb://greet-api
+              predicates:
+                - Path=/greet
+
+server:
+  port: 3333
